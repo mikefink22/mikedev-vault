@@ -1,0 +1,5 @@
+# No formatear archivos Markdown: las tablas quedan con padding
+# que genera líneas muy largas y difíciles de editar en el raw.
+README.md
+CONTRIBUTING.md
+secciones/*.md
